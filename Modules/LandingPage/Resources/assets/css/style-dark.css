@@ -2259,10 +2259,10 @@ progress {
     display: block;
     width: 100%;
     padding: 0.575rem 1rem;
-    font-size: 0.875rem;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.5;
-    color: #808191;
+    color: #5B5B5B;
     background-color: #22242c;
     background-clip: padding-box;
     border: 2px solid #3E3F4A;

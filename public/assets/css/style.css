@@ -14,6 +14,7 @@ File: style.css
    * Licensed under MIT (https://github.com/twbs/bootstrap/blob/main/LICENSE)
    */
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 :root {
     --bs-blue: #51459d;
@@ -3313,8 +3314,8 @@ textarea.is-invalid.dataTable-input {
 
 .btn-primary {
     --bs-btn-color: #ffffff;
-    --bs-btn-bg: #51459d;
-    --bs-btn-border-color: #51459d;
+    --bs-btn-bg: #6356FA;
+    --bs-btn-border-color: #6356FA;
     --bs-btn-hover-color: #ffffff;
     --bs-btn-hover-bg: #453b85;
     --bs-btn-hover-border-color: #41377e;
@@ -3330,8 +3331,8 @@ textarea.is-invalid.dataTable-input {
 
 .btn-secondary {
     --bs-btn-color: #ffffff;
-    --bs-btn-bg: #6c757d;
-    --bs-btn-border-color: #6c757d;
+    --bs-btn-bg: #F97E4A;
+    --bs-btn-border-color: #F97E4A;
     --bs-btn-hover-color: #ffffff;
     --bs-btn-hover-bg: #5c636a;
     --bs-btn-hover-border-color: #565e64;
@@ -3398,8 +3399,8 @@ textarea.is-invalid.dataTable-input {
 
 .btn-danger {
     --bs-btn-color: #ffffff;
-    --bs-btn-bg: #ff3a6e;
-    --bs-btn-border-color: #ff3a6e;
+    --bs-btn-bg: #F94AA5;
+    --bs-btn-border-color: #F94AA5;
     --bs-btn-hover-color: #ffffff;
     --bs-btn-hover-bg: #d9315e;
     --bs-btn-hover-border-color: #cc2e58;
@@ -3619,8 +3620,8 @@ textarea.is-invalid.dataTable-input {
 }
 
 .btn-sm, .btn-group-sm > .btn {
-    --bs-btn-padding-y: 0.25rem;
-    --bs-btn-padding-x: 0.5rem;
+    --bs-btn-padding-y: 9px;
+    --bs-btn-padding-x: 10px;
     --bs-btn-font-size: 0.76563rem;
     --bs-btn-border-radius: 4px;
 }
@@ -9099,7 +9100,9 @@ textarea.is-invalid.dataTable-input {
 
 .text-muted {
     --bs-text-opacity: 1;
-    color: #6c757d !important;
+    color: #4C4C4C!important;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 .text-black-50 {
@@ -16941,8 +16944,8 @@ body.theme-6 .list-group-item.active {
 body.theme-6 .progress-bar:not([class*="bg-"]),
   body.theme-6 .btn-primary {
     --bs-btn-color: #ffffff;
-    --bs-btn-bg: #008ECC;
-    --bs-btn-border-color: #008ECC;
+    /* --bs-btn-bg: #008ECC; */
+    /* --bs-btn-border-color: #008ECC; */
     --bs-btn-hover-color: #ffffff;
     --bs-btn-hover-bg: #0079ad;
     --bs-btn-hover-border-color: #0072a3;
@@ -22081,7 +22084,7 @@ body .table thead th {
 }
 
 .card:not(.table-card) .table-responsive {
-    margin: -25px -25px 0 -25px;
+    margin: -25px -25px 0 -25px;    
     width: calc(100% + 50px);
 }
 
@@ -22115,6 +22118,7 @@ body .table thead th {
     display: flex;
     align-items: center;
     white-space: nowrap;
+
 }
 
 .dataTable-dropdown label select.dataTable-selector {

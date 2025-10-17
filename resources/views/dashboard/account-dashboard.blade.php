@@ -243,7 +243,7 @@
             <div class="row">
                 <div class="col-xxl-7">
                     <div class="row gy-4 mb-4 dash-row">
-                        <div class="col-sm-6 col-12 dash-info-card">
+                        <div class="col-sm-6  col-12  dash-info-card">
                             <div class="info-card-inner card mb-0">
                                 <svg class="star-bg" width="83" height="79" viewBox="0 0 83 79" fill="none"
                                     xmlns="http://www.w3.org/2000/svg">
