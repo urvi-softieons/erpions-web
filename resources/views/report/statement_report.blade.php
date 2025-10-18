@@ -1,14 +1,3 @@
-<style>
-.top-box {
-    background-color: #f9f9f9;
-    color: #555555;
-    padding: 10px 20px;
-    border: 1px solid #CDCDCD;
-    border-radius: 10px;
-    font-size: 12px;
-}
-</style>
-
 @extends('layouts.admin')
 @section('page-title')
 {{ __('Account Statement Summary') }}
@@ -95,29 +84,24 @@ $(document).ready(function() {
     </div>
 </div>
 
-<div class="container-fluid mt-3">
+<div class="container-fluid mt-3" >
     <div class="row">
         {{-- Left Sidebar (20%) --}}
         <div class="col-xl-2 col-lg-3 col-md-4 col-sm-12">
-            <!-- <div class="card h-100">
-                <div class="card-body p-0">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item active">Account Statement</li>
-                        <li class="list-group-item">Invoice Summary</li>
-                        <li class="list-group-item">Sales Report</li>
-                        <li class="list-group-item">Receivables</li>
-                        <li class="list-group-item">Payables</li>
-                        <li class="list-group-item">Bill Summary</li>
-                        <li class="list-group-item">Product Stock</li>
-                        <li class="list-group-item">Cash Flow</li>
-                        <li class="list-group-item">Transaction</li>
-                        <li class="list-group-item">Income Summary</li>
-                        <li class="list-group-item">Expense Summary</li>
-                        <li class="list-group-item">Income Vs Expense</li>
-                        <li class="list-group-item">Tax Summary</li>
-                    </ul>
-                </div>
-            </div> -->
+            <div class="dropdown d-flex flex-column rounded-3" style="border:1px solid #ffffff; background-color:#ffffff;">
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a-active px-3">Account Statement</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Invoice Summary</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Sales Report</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Receivables</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Payables</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Product Stock</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Cash Flow</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Transaction</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Income Summary</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Expense Summary</a>
+                <a href="#" class="border-bottom py-3 text-decoration-none dropdown-a px-3">Income Vs Expense</a>
+                <a href="#" class="py-3 text-decoration-none dropdown-a px-3">Tax Summary</a>
+            </div>
         </div>
 
         {{-- Right Content (80%) --}}
