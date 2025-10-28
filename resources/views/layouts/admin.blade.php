@@ -206,13 +206,11 @@
                             <div class="page-header-title">
                                 <h4 class="mb-2">@yield('page-title')</h4>
                             </div>
-                            <ul class="breadcrumb">
+                            <!-- <ul class="breadcrumb">
                                 @yield('breadcrumb')
-                            </ul>
+                            </ul> -->
                         </div>
-                        <div class="action-btn-col">
-                            @yield('action-btn')
-                        </div>
+                    
                     </div>
                 </div>
             </div>

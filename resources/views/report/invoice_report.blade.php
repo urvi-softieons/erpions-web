@@ -219,8 +219,15 @@ $(document).ready(function() {
         </div>
 
         {{-- Right Content (80%) --}}
-        <div class="col-xl-10 col-lg-12 col-md-4 col-sm-12">
-            <div class="row">
+        <div class="col-xl-10 col-lg-12 col-md-8 col-sm-12 rounded-3" style="background-color:#FFFFFF;">
+            <div class="container mt-3 border-bottom">
+                <div class="d-flex justify-content-end mb-2">
+                    <div class="action-btn-col">
+                        @yield('action-btn')
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3">
                 <div class="col-xl-12">
                     <div class="mt-2 " id="multiCollapseExample1">
                         <div class="card">
@@ -601,12 +608,12 @@ $(document).ready(function() {
                                                             data-height="300">
                                                             <div id="apexchartsrt56yrcq"
                                                                 class="apexcharts-canvas apexchartsrt56yrcq  apexcharts-theme-light"
-                                                                style="width: 1465px; height: 300px;"><svg
-                                                                    id="SvgjsSvg1958" width="1200" height="300"
+                                                                style=" height: 300px;"><svg
+                                                                    id="SvgjsSvg1958" width="100%" height="300"
                                                                     xmlns="http://www.w3.org/2000/svg" version="1.1"
                                                                     xmlns:xlink="http://www.w3.org/1999/xlink"
                                                                     xmlns:svgjs="http://svgjs.dev"
-                                                                    class="apexcharts-svg" xmlns:data="ApexChartsNS"
+                                                                    class="apexcharts-svg overflow-x-scroll" xmlns:data="ApexChartsNS"
                                                                     transform="translate(0, 0)"
                                                                     style="background: transparent;">
                                                                     <g id="SvgjsG1960"
